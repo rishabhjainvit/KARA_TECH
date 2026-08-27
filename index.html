@@ -1,1035 +1,665 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
- 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="./style/bootstrap.css">
-
-    <!-- Owl Carousel CSS -->
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
-
-    <!-- Swiper CSS -->
-    <link rel="stylesheet"
-      href="https://unpkg.com/swiper/swiper-bundle.min.css">
-
-    <!-- Custom Theme CSS -->
-    <link rel="stylesheet" href="./style/theme.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="./assets/imgs/favicon.svg">
-
-    <title>KARA Technologies | Enterprise Software, AI & Digital Solutions - Premium Theme</title>
-  </head>
-  <body>
-    <canvas id="dustCanvas" class="w-100"></canvas>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-blur sticky-top">
-      <div class="container-fluid">
-        <a class="navbar-brand fw-bold text-white fs-4" href="#">
-  KARA Technologies
-</a>
-
-<!-- Logo will be added later
-<a class="navbar-brand fw-bold" href="#">
-  <img src="./assets/imgs/Logo.svg" alt="KARA Technologies Logo" class="logo-img">
-</a>
--->
-
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent" aria-expanded="false"
-          aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Service</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Contact Us</a>
-            </li>
-          </ul>
-        </div>
-        <button class="btn btn-outline-light	d-none d-sm-block theme-cta">
-          Get a Free Quote
-          <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="16"
-            height="16" fill="#ffffff" viewBox="0 0 256 256">
-            <path
-              d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
-          </svg>
-        </button>
-      </div>
-    </nav>
-
-    <!-- Hero Section -->
-
-    <div id="hero-section">
-  <div class="hero-title mx-auto text-center px-5 pt-5">
-    <h1 class="hero-heading px-5">
-      Engineering Secure, Scalable & Intelligent Digital Solutions
-    </h1>
-    <div class="hero-subtitle mt-3">
-      <p class="mb-0 hero-subheading">
-        Empowering businesses with modern software, AI-driven systems,
-      </p>
-      <p class="mb-0 hero-subheading">
-        and technology built for performance, growth, and reliability.
-      </p>
-    </div>
-  </div>
-
-  <div class="scroll-down">
-    <div class="chevron"></div>
-    <div class="chevron"></div>
-    <div class="chevron"></div>
-    <span class="text">Explore Our Solutions</span>
-  </div>
-</div>
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <meta name="description" content="KARA Technologies powers digital transformation for small and local businesses across India, while serving clients globally. Websites, apps, marketing and more — built simple, priced fair.">
+   <link rel="shortcut icon" href="img/favicon.png">
+   <!-- GOOGLE FONTS CDN LINK -->
+   <link rel="preconnect" href="https://fonts.gstatic.com">
+   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <!-- CSS LINK -->
+   <link rel="stylesheet" href="css/bootstrap.css">
+   <!-- AOS ANIAMATION PLUGIN -->
+   <link rel="stylesheet" href="css/animate.css">
+   <!-- OWL CAROUSEL PLUGIN -->
+   <link rel="stylesheet" href="css/owl.carousel.min.css">
+   <link rel="stylesheet" href="css/owl.theme.default.min.css">
+   <!-- MAGNIFIC POPUP PLUGIN -->
+   <link rel="stylesheet" href="css/magnific-popup.css">
+   <link rel="stylesheet" href="css/custom.css">
+   <title>KARA Technologies | The Operating System for Local Business in India</title>
+</head>
+<body>
 
 
-    <!-- About Us Section -->
 
-    <section id="about-us" class="w-100">
-  <div class="about-us-content container py-5">
-    <div class="section-heading text-center">
-      <p class="mb-3">About KARA Technologies</p>
-      <h3>Driving Business Growth Through Secure and Scalable Technology</h3>
-    </div>
-
-    <div class="about-us-info row w-100 py-5 my-5">
-      <div class="col-xl-6">
-        <div class="about-us-img">
-          <img class="img-fluid" src="./assets/imgs/about-us.png" alt="KARA Technologies Team">
-        </div>
-      </div>
-
-      <div class="col-xl-6">
-        <div class="about-us-content d-flex flex-column h-100 justify-content-between">
-          <div class="about-us-text">
-
-            <p class="paragraph-quote mb-4">
-              We build technology that strengthens operations, improves efficiency, and supports long-term scalability.
-            </p>
-
-            <p class="mb-4">
-              KARA Technologies is a modern IT solutions company specializing in web applications, mobile platforms, AI-driven automation, and custom enterprise software. We work with startups, enterprises, and growing businesses to deliver systems that are reliable, secure, and performance-focused.
-            </p>
-
-            <p class="mb-4">
-              Our approach combines technical expertise with a strong understanding of business processes. Every solution we design is aligned with operational goals, ensuring technology becomes a growth enabler rather than just a tool.
-            </p>
-
-            <p>
-              From cloud-based infrastructures to intelligent backend systems, we focus on scalable architecture, data security, and on-time delivery. Our mission is to provide technology solutions that create measurable impact and sustainable business value.
-            </p>
-
-          </div>
-
-          <div class="about-us-cta">
-            <button class="btn btn-outline-light theme-cta">
-              Explore Our Services
-              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
-                width="16" height="16" fill="#ffffff" viewBox="0 0 256 256">
-                <path
-                  d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
-              </svg>
-            </button>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <!-- Counter Section -->
-
-    <!-- <section id="counter-section" class="bg-theme-dark">
-      <div class="container-fluid py-3">
-        <div class="row w-100 couunter-container">
-          <div class="col-xl-3 text-center number-counter">
-            <h1 class="counter mb-4" data-target="400" data-label="+">0</h1>
-            <p>Projects Competed</p>
-          </div>
-          <div class="col-xl-3 text-center number-counter">
-            <h1 class="counter mb-4" data-target="98" data-label="%">0</h1>
-            <p>Successful Years</p>
-          </div>
-          <div class="col-xl-3 text-center number-counter">
-            <h1 class="counter mb-4" data-target="15" data-label="+">0</h1>
-            <p>Client Retention</p>
-          </div>
-          <div class="col-xl-3 text-center number-counter">
-            <h1 class="counter mb-4" data-target="30" data-label="+">0</h1>
-            <p>Countries</p>
-          </div>
-        </div>
-      </div>
-    </section> -->
-    <section id="counter-section" class="bg-theme-dark">
-  <div class="container-fluid py-3">
-    <div class="row w-100 couunter-container">
-
-      <div class="col-xl-3 text-center number-counter">
-        <h1 class="counter mb-4" data-target="10" data-label="+">0</h1>
-        <p>Projects Delivered</p>
-      </div>
-
-      <div class="col-xl-3 text-center number-counter">
-        <h1 class="counter mb-4" data-target="5" data-label="+">0</h1>
-        <p>Industry Domains Served</p>
-      </div>
-
-      <div class="col-xl-3 text-center number-counter">
-        <h1 class="counter mb-4" data-target="100" data-label="%">0</h1>
-        <p>Commitment to Quality & Security</p>
-      </div>
-
-      <div class="col-xl-3 text-center number-counter">
-        <h1 class="counter mb-4" data-target="24" data-label="/7">0</h1>
-        <p>Technical Support Availability</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-    <!-- IT Solution Section  -->
-
-    <section id="IT-solution" class="py-5">
-      <div class="IT-solution-content container py-5">
-        <div class="section-heading text-center">
-          <p class="mb-3">IT Solutions</p>
-          <h3>Excellence Redefined: Unleashing Tailored Solutions for Your
-            Success Journey.</h3>
-        </div>
-        <div class="TI-solution-cards row w-100 py-4 my-5">
-          <div class="col-xl-3">
-            <div class="card w-100">
-              <div class="card-icon mb-4">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
-                  fill="#ffffff" viewBox="0 0 256 256">
-                  <path
-                    d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"></path>
-                </svg>
-              </div>
-              <p class="solution-title fs-4 mt-3">Deliver On Time</p>
-              <hr class="my-4">
-              <p>Timely precision, where promises meet performance, ensuring
-                your project's success.</p>
-            </div>
-          </div>
-          <div class="col-xl-3">
-            <div class="card w-100">
-              <div class="card-icon mb-4">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
-                  fill="#ffffff" viewBox="0 0 256 256">
-                  <path
-                    d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"></path>
-                </svg>
-              </div>
-              <p class="solution-title fs-4 mt-3">Security</p>
-              <hr class="my-4">
-              <p>Timely precision, where promises meet performance, ensuring
-                your project's success.</p>
-            </div>
-          </div>
-          <div class="col-xl-3">
-            <div class="card w-100">
-              <div class="card-icon mb-4">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
-                  fill="#ffffff" viewBox="0 0 256 256">
-                  <path
-                    d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"></path>
-                </svg>
-              </div>
-              <p class="solution-title fs-4 mt-3">Flexibility</p>
-              <hr class="my-4">
-              <p>Timely precision, where promises meet performance, ensuring
-                your project's success.</p>
-            </div>
-          </div>
-          <div class="col-xl-3">
-            <div class="card w-100">
-              <div class="card-icon mb-4">
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
-                  fill="#ffffff" viewBox="0 0 256 256">
-                  <path
-                    d="M152,120H136V56h8a32,32,0,0,1,32,32,8,8,0,0,0,16,0,48.05,48.05,0,0,0-48-48h-8V24a8,8,0,0,0-16,0V40h-8a48,48,0,0,0,0,96h8v64H104a32,32,0,0,1-32-32,8,8,0,0,0-16,0,48.05,48.05,0,0,0,48,48h16v16a8,8,0,0,0,16,0V216h16a48,48,0,0,0,0-96Zm-40,0a32,32,0,0,1,0-64h8v64Zm40,80H136V136h16a32,32,0,0,1,0,64Z"></path>
-                </svg>
-              </div>
-              <p class="solution-title fs-4 mt-3">Pricing</p>
-              <hr class="my-4">
-              <p>Timely precision, where promises meet performance, ensuring
-                your project's success.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Our Services -->
-
-    <section id="our-services" class="py-5">
-      <div class="our-services-content container py-5">
-        <div class="section-heading text-center">
-          <p class="mb-3">Our Services</p>
-          <h3>Excellence Redefined: Unleashing Tailored Solutions for Your
-            Success Journey.</h3>
-        </div>
-        <div class="our-services-according row w-100 py-4 my-5 px-5">
-          <div class="accordion" id="accordionExample">
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingOne">
-                <button class="accordion-button" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#collapseOne"
-                  aria-expanded="true" aria-controls="collapseOne">
-                  <span class="accordion-title">01</span>
-                  <span class="accordion-title ms-4">Entreprise Service</span>
-                  <span class="ms-auto">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="32"
-                      height="32" fill="#ffffff" viewBox="0 0 256 256"
-                      stroke-width="2" stroke="#45ds65">
-                      <path
-                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-93.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"></path>
-                    </svg>
-                  </span>
-                </button>
-              </h2>
-              <div id="collapseOne" class="accordion-collapse collapse"
-                aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                <div class="accordion-body">
-                  <div class="accordion-body-description">
-                    <p class="service-description mb-0">
-                      Empower your business with the limitless potential of AI.
-                      From developing intelligent chatbots to implementing
-                      machine learning algorithms, we provide innovative
-                      solutions that automate processes, enhance
-                      decision-making, and drive unparalleled efficiency. Let us
-                      help you stay ahead in the era of smart technologies.
-                    </p>
-                  </div>
-                  <div class="accordion-horizontal-scroll mt-4 d-flex gap-3">
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/AI.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/frontend-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/dedicated-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/mobile-dev.png"
-                        alt>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingtwo">
-                <button class="accordion-button" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#collapsetwo"
-                  aria-expanded="true" aria-controls="collapsetwo">
-                  <span class="accordion-title">02</span>
-                  <span class="accordion-title ms-4">Expertise Service</span>
-                  <span class="ms-auto">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="32"
-                      height="32" fill="#ffffff" viewBox="0 0 256 256"
-                      stroke-width="2" stroke="#45ds65">
-                      <path
-                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-93.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"></path>
-                    </svg>
-                  </span>
-                </button>
-              </h2>
-              <div id="collapsetwo" class="accordion-collapse collapse"
-                aria-labelledby="headingtwo" data-bs-parent="#accordionExample">
-                <div class="accordion-body">
-                  <div class="accordion-body-description">
-                    <p class="service-description mb-0">
-                      Empower your business with the limitless potential of AI.
-                      From developing intelligent chatbots to implementing
-                      machine learning algorithms, we provide innovative
-                      solutions that automate processes, enhance
-                      decision-making, and drive unparalleled efficiency. Let us
-                      help you stay ahead in the era of smart technologies.
-                    </p>
-                  </div>
-                  <div class="accordion-horizontal-scroll mt-4 d-flex gap-3">
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/AI.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/frontend-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/dedicated-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/mobile-dev.png"
-                        alt>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingthree">
-                <button class="accordion-button" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#collapsethree"
-                  aria-expanded="true" aria-controls="collapsethree">
-                  <span class="accordion-title">03</span>
-                  <span class="accordion-title ms-4">Process</span>
-                  <span class="ms-auto">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="32"
-                      height="32" fill="#ffffff" viewBox="0 0 256 256"
-                      stroke-width="2" stroke="#45ds65">
-                      <path
-                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-93.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"></path>
-                    </svg>
-                  </span>
-                </button>
-              </h2>
-              <div id="collapsethree" class="accordion-collapse collapse show"
-                aria-labelledby="headingthree"
-                data-bs-parent="#accordionExample">
-                <div class="accordion-body">
-                  <div class="accordion-body-description">
-                    <p class="service-description mb-0">
-                      Empower your business with the limitless potential of AI.
-                      From developing intelligent chatbots to implementing
-                      machine learning algorithms, we provide innovative
-                      solutions that automate processes, enhance
-                      decision-making, and drive unparalleled efficiency. Let us
-                      help you stay ahead in the era of smart technologies.
-                    </p>
-                  </div>
-                  <div class="accordion-horizontal-scroll mt-4 d-flex gap-3">
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/AI.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/frontend-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/dedicated-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/mobile-dev.png"
-                        alt>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingfour">
-                <button class="accordion-button" type="button"
-                  data-bs-toggle="collapse" data-bs-target="#collapsefour"
-                  aria-expanded="true" aria-controls="collapsefour">
-                  <span class="accordion-title">04</span>
-                  <span class="accordion-title ms-4">Mobile App
-                    Development</span>
-                  <span class="ms-auto">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="32"
-                      height="32" fill="#ffffff" viewBox="0 0 256 256"
-                      stroke-width="2" stroke="#45ds65">
-                      <path
-                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm45.66-93.66a8,8,0,0,1,0,11.32l-32,32a8,8,0,0,1-11.32-11.32L148.69,136H88a8,8,0,0,1,0-16h60.69l-18.35-18.34a8,8,0,0,1,11.32-11.32Z"></path>
-                    </svg>
-                  </span>
-                </button>
-              </h2>
-              <div id="collapsefour" class="accordion-collapse collapse"
-                aria-labelledby="headingfour"
-                data-bs-parent="#accordionExample">
-                <div class="accordion-body">
-                  <div class="accordion-body-description">
-                    <p class="service-description mb-0">
-                      Empower your business with the limitless potential of AI.
-                      From developing intelligent chatbots to implementing
-                      machine learning algorithms, we provide innovative
-                      solutions that automate processes, enhance
-                      decision-making, and drive unparalleled efficiency. Let us
-                      help you stay ahead in the era of smart technologies.
-                    </p>
-                  </div>
-                  <div class="accordion-horizontal-scroll mt-4 d-flex gap-3">
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/AI.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/frontend-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid"
-                        src="./assets/imgs/dedicated-dev.png" alt>
-                    </div>
-                    <div class="service-img">
-                      <img class="img-fluid" src="./assets/imgs/mobile-dev.png"
-                        alt>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio -->
-
-    <section id="portfolio" class="py-5">
-  <div class="our-services-content container py-5">
-    <div class="section-heading text-center">
-      <p class="mb-3">Our Work & Innovations</p>
-      <h3>Building the Next Generation of Intelligent Business Systems</h3>
-    </div>
-
-    <div class="row w-100 py-4 my-5">
-      <div class="swiper-container">
-        <div class="swiper-wrapper">
-
-          <!-- PROJECT 1 -->
-          <div class="slider-item swiper-slide d-flex row w-100">
-            <div class="slider-image-wrapper col-xl-6">
-              <img class="slider-image" src="./assets/imgs/portfolio-1.png" alt="Financial CRM Platform">
-            </div>
-            <div class="slider-item-content col-xl-6 d-flex flex-column justify-content-between">
-              <div class="portfolio-section-top">
-                <p class="portfolio-category">Enterprise Software</p>
-                <h4 class="swiper-heading portfolio-title">Financial CRM Management System</h4>
-                <p class="swiper-desc mt-3">
-                  A centralized CRM platform designed to help financial teams manage client data, automate reporting, and improve operational transparency. Built to replace manual tracking systems and improve decision-making accuracy.
-                </p>
-              </div>
-              <div class="portfolio-section-bottom">
-                <p class="portfolio-category">Technology Stack</p>
-                <div class="tech-logos d-flex gap-4 mt-3">
-                  <img class="img-fluid" src="./assets/imgs/Technology.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-1.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-2.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-3.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-4.png" alt>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- PROJECT 2 -->
-          <div class="slider-item swiper-slide d-flex row w-100">
-            <div class="slider-image-wrapper col-xl-6">
-              <img class="slider-image" src="./assets/imgs/portfolio-1.png" alt="AI Chatbot Platform">
-            </div>
-            <div class="slider-item-content col-xl-6 d-flex flex-column justify-content-between">
-              <div class="portfolio-section-top">
-                <p class="portfolio-category">AI & Automation</p>
-                <h4 class="swiper-heading portfolio-title">AI-Powered Customer Support Chatbot</h4>
-                <p class="swiper-desc mt-3">
-                  An intelligent chatbot platform built to automate customer interactions, reduce support workload, and provide instant responses using natural language processing and backend integrations.
-                </p>
-              </div>
-              <div class="portfolio-section-bottom">
-                <p class="portfolio-category">Technology Stack</p>
-                <div class="tech-logos d-flex gap-4 mt-3">
-                  <img class="img-fluid" src="./assets/imgs/Technology.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-1.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-2.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-3.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-4.png" alt>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- PROJECT 3 -->
-          <div class="slider-item swiper-slide d-flex row w-100">
-            <div class="slider-image-wrapper col-xl-6">
-              <img class="slider-image" src="./assets/imgs/portfolio-1.png" alt="Business Automation Software">
-            </div>
-            <div class="slider-item-content col-xl-6 d-flex flex-column justify-content-between">
-              <div class="portfolio-section-top">
-                <p class="portfolio-category">Business Automation</p>
-                <h4 class="swiper-heading portfolio-title">Custom Business Process Automation System</h4>
-                <p class="swiper-desc mt-3">
-                  A workflow automation platform designed to eliminate manual processes, connect internal systems, and improve operational speed and accuracy across departments.
-                </p>
-              </div>
-              <div class="portfolio-section-bottom">
-                <p class="portfolio-category">Technology Stack</p>
-                <div class="tech-logos d-flex gap-4 mt-3">
-                  <img class="img-fluid" src="./assets/imgs/Technology.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-1.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-2.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-3.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-4.png" alt>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- PROJECT 4 -->
-          <div class="slider-item swiper-slide d-flex row w-100">
-            <div class="slider-image-wrapper col-xl-6">
-              <img class="slider-image" src="./assets/imgs/portfolio-1.png" alt="Enterprise Mobile App">
-            </div>
-            <div class="slider-item-content col-xl-6 d-flex flex-column justify-content-between">
-              <div class="portfolio-section-top">
-                <p class="portfolio-category">Mobile Application</p>
-                <h4 class="swiper-heading portfolio-title">Enterprise Operations Mobile App</h4>
-                <p class="swiper-desc mt-3">
-                  A mobile platform enabling teams to access real-time data, track operations, and collaborate remotely. Designed for performance, security, and seamless backend integration.
-                </p>
-              </div>
-              <div class="portfolio-section-bottom">
-                <p class="portfolio-category">Technology Stack</p>
-                <div class="tech-logos d-flex gap-4 mt-3">
-                  <img class="img-fluid" src="./assets/imgs/Technology.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-1.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-2.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-3.png" alt>
-                  <img class="img-fluid" src="./assets/imgs/Technology-4.png" alt>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="slider-buttons">
-          <button class="swiper-button-prev"></button>
-          <button class="swiper-button-next"></button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-    <!-- Testimonials -->
-
-    <!-- <section id="testimonial" class="py-5">
-      <div class="testimonial-container container py-5">
-        <div class="section-heading text-center">
-          <p class="mb-3">Portfolio</p>
-          <h3>From Challenge to Victory: Exploring Case Studies of Innovation
-            and Excellence.</h3>
-        </div>
-        <section class="testimonials mt-4">
-          <div class="container">
-
-            <div class="row">
-              <div class="col-sm-12">
-                <div id="customers-testimonials" class="owl-carousel">
-                  <div class="item">
-                    <div class="shadow-effect d-flex gap-4">
-                      <img class="img-circle img-fluid"
-                        src="./assets/imgs/testimonial-face.png" alt>
-                      <div class="testimonial-content d-flex flex-column gap-1">
-                        <p class="testimonial-person-name">Jacob</p>
-                        <p class="testimonial-company-name">CEO - IT Solution
-                          Company</p>
-                        <p class="testimonial-message">Lorem ipsum dolor sit
-                          amet consectetur. Bibendum quis fringilla odio
-                          maecenas magna eu ultrices aliquam egestas. Enim
-                          phasellus eu commodo nibh vitae amet elit. Ut natoque
-                          dui.</p>
-                      </div>
-                    </div>
-                  </div>
-                
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section> -->
-
-   
-
-    <section id="testimonial" class="py-5">
-  <div class="testimonial-container container py-5">
-    <div class="section-heading text-center">
-      <p class="mb-3">Founder</p>
-      <h3>Leadership Behind KARA Technologies</h3>
-    </div>
-
-    <section class="testimonials mt-4">
+   <!-- ======================================== NAVIGRATION ======================================== -->
+   <nav id="navigration" class="navbar fixed-top p-0">
       <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-
-            <div class="item">
-              <div class="shadow-effect d-flex gap-4 align-items-center">
-
-                <!-- <img class="img-circle img-fluid"
-                  src="./assets/imgs/testimonial-face.png" alt="Rishabh Jain"> -->
-
-                <div class="testimonial-content d-flex flex-column gap-2">
-                  <p class="testimonial-person-name">Rishabh Jain</p>
-                  <p class="testimonial-company-name">Founder & Technology Lead, KARA Technologies</p>
-
-                  <p class="testimonial-message">
-                    Rishabh Jain founded KARA Technologies with a vision to build secure, scalable, and intelligent digital systems that help businesses operate more efficiently. With a strong focus on modern software engineering, automation, and performance-driven solutions, he leads the company’s mission to deliver reliable technology platforms tailored to real business needs.
-                  </p>
-
-                  <p class="testimonial-message">
-                    His approach combines technical expertise with business understanding, ensuring every solution created by KARA Technologies is practical, future-ready, and built for long-term growth.
-                  </p>
-                </div>
-
-              </div>
+         <a class="logo" href="index.html"><img src="img/logo2.png" alt="KARA Technologies" style="height:44px;"></a>
+         <div class="sidenav">
+            <div class="header">
+               <a class="logo d-lg-none" href="index.html"><img src="img/logo2.png" alt="KARA Technologies" style="height:36px;"></a>
+               <a href="#" class="d-lg-none" id="showsidenav"><img src="img/icon/letter-x.png" alt=""> </a>
             </div>
-
-          </div>
-        </div>
+            <ul class="mb-0">
+               <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+               <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+               <li class="nav-item dropdown">
+                  <a class="nav-link" data-toggle="collapse" href="#menu1">Company <i class="fal fa-angle-down"></i></a>
+                  <div id="menu1" class="dropdown-menus collapse">
+                     <a class="dropdown-item" href="index.html#featureSection"><span>About Us</span></a>
+                     <a class="dropdown-item" href="index.html#industriesSection"><span>Industries We Serve</span></a>
+                     <a class="dropdown-item" href="index.html#founderSection"><span>Our Founder</span></a>
+                     <a class="dropdown-item" href="index.html#testimonialSection"><span>Testimonials</span></a>
+                  </div>
+               </li>
+               <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+         </div>
+         <a href="contact.html" class="btn font-btn get-quote d-none d-md-block"><i class="fal fa-chevron-right"></i> <span>Get Started</span></a>
+         <div id="hamburger" class="d-lg-none">
+            <img src="img/icon/menu.png" class="img01" alt="">
+         </div>
       </div>
-    </section>
-  </div>
-</section>
+   </nav>
 
- <!-- <section id="get-in-touch" class="py-5">
-      <div class="our-services-content container py-5">
-        <div class="our-services-according row w-100">
-          <div class="col-xl-6">
-            <div
-              class="contact-form-container d-flex flex-column justify-content-between">
-              <div class="section-heading w-75 mx-0 my-0">
-                <h3>Your Vision, Our Mission: Let's Shape Success Together.</h3>
-              </div>
-              <div class="form-content d-flex flex-column gap-2">
-                <div class="name-input">
-                  <input type="email" class="form-control"
-                    id="exampleInputEmail1" placeholder="Name">
-                </div>
-                <div class="company-name-input">
-                  <input type="email" class="form-control"
-                    id="exampleInputEmail1" placeholder="Company Name">
-                </div>
-                <div class="email-input">
-                  <input type="email" class="form-control"
-                    id="exampleInputEmail1" aria-describedby="emailHelp"
-                    placeholder="Email">
-                </div>
-                <div class="desc-input">
-                  <textarea class="form-control"
-                    placeholder="Describe your requirement"
-                    id="floatingTextarea2" style="height: 100px"></textarea>
-                </div>
-              </div>
-              <div class="contact-cta">
-                <button class="btn btn-fill-primary">
-                  <span>Submit</span>
-                  <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
-                    width="16" height="16" fill="#121212" viewBox="0 0 256 256">
-                    <path
-                      d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path>
-                  </svg>
-                </button>
-              </div>
+
+
+   <!-- ======================================== HOME SECTION ======================================== -->
+   <section id="homeSection">
+      <div class="owl-carousel">
+         <div class="slider-box slider-box1">
+            <div class="overlay">
+               <div class="container">
+                  <div class="row">
+                     <div class="col">
+                        <div class="txt-box">
+                           <div class="txt-area">
+                              <p>WELCOME TO KARA TECHNOLOGIES</p>
+                              <h1>THE OPERATING SYSTEM FOR LOCAL BUSINESS IN INDIA</h1>
+                              <a href="service.html" class="btn layer-btn">EXPLORE OUR SERVICES</a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
             </div>
-          </div>
-          <div class="col-xl-6">
-            <div class="section-heading w-75 mx-0 my-0">
-              <p class="mb-3">Get in Touch</p>
-              <h3>Connect for Excellence: Your Gateway to Exceptional
-                Solutions.</h3>
+         </div>
+         <div class="slider-box slider-box2">
+            <div class="overlay">
+               <div class="container">
+                  <div class="row">
+                     <div class="col">
+                        <div class="txt-box" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
+                           <div class="txt-area">
+                              <p>DIGITAL TRANSFORMATION, SIMPLIFIED</p>
+                              <h1>TECHNOLOGY THAT HELPS SMALL BUSINESS GROW</h1>
+                              <a href="contact.html" class="btn layer-btn">GET IN TOUCH</a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
             </div>
-            <div class="row w-100 px-0 mt-5">
-              <div class="col-xl-6 mb-4">
-                <div
-                  class="address-container d-flex flex-column justify-content-between">
-                  <div class="flag">
-                    <img src="./assets/imgs/IN.png" alt class="img-fluid">
-                  </div>
-                  <div class="address-title">
-                    <p class="text-secondary">Development Office</p>
-                  </div>
-                  <div class="address-desc text-primary">
-                    <p>2 County Court Blvd, <br>
-                      Suite 400, Brampton, <br>
-                      Ontario L6W 3W8</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-xl-6 mb-4">
-                <div
-                  class="address-container d-flex flex-column justify-content-between">
-                  <div class="flag">
-                    <img src="./assets/imgs/UAE.png" alt class="img-fluid">
-                  </div>
-                  <div class="address-title">
-                    <p class="text-secondary">Development Office</p>
-                  </div>
-                  <div class="address-desc text-primary">
-                    <p>2 County Court Blvd, <br>
-                      Suite 400, Brampton, <br>
-                      Ontario L6W 3W8</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-xl-6 mb-4">
-                <div
-                  class="address-container d-flex flex-column justify-content-between">
-                  <div class="flag">
-                    <img src="./assets/imgs/CA.png" alt class="img-fluid">
-                  </div>
-                  <div class="address-title">
-                    <p class="text-secondary">Development Office</p>
-                  </div>
-                  <div class="address-desc text-primary">
-                    <p>2 County Court Blvd, <br>
-                      Suite 400, Brampton, <br>
-                      Ontario L6W 3W8</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+         </div>
       </div>
-    </section> -->
-    <section id="get-in-touch" class="py-5">
-  <div class="our-services-content container py-5">
-    <div class="our-services-according row w-100">
+   </section>
 
-      <div class="col-xl-6">
-        <div class="contact-form-container d-flex flex-column justify-content-between">
-          <div class="section-heading w-75 mx-0 my-0">
-            <h3>Discuss Your Technology Requirements With Our Team</h3>
-          </div>
 
-          <div class="form-content d-flex flex-column gap-2">
-            <div class="name-input">
-              <input type="text" class="form-control" placeholder="Full Name">
-            </div>
-            <div class="company-name-input">
-              <input type="text" class="form-control" placeholder="Company Name">
-            </div>
-            <div class="email-input">
-              <input type="email" class="form-control" placeholder="Business Email">
-            </div>
-            <div class="desc-input">
-              <textarea class="form-control" placeholder="Describe your project requirements" style="height: 100px"></textarea>
-            </div>
-          </div>
 
-          <div class="contact-cta">
-            <button class="btn btn-fill-primary">
-              <span>Send Inquiry</span>
-              <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg"
-                width="16" height="16" fill="#121212" viewBox="0 0 256 256">
-                <path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72Z"></path>
-              </svg>
-            </button>
-          </div>
-        </div>
+   <!-- ======================================== FEATURE SECTION ======================================== -->
+   <section id="featureSection">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-7">
+               <div class="img-box">
+                  <img src="img/featured-image-1.jpg" class="img01 wow slideInLeft" data-wow-duration="1.5s" alt="">
+                  <img src="img/featured-image-2.jpg" class="img02 wow slideInLeft" data-wow-duration="2s" alt="">
+               </div>
+            </div>
+            <div class="col-lg-5">
+               <div class="txt-box">
+                  <div class="sec-header">
+                     <h2>BUILDING INDIA'S DIGITAL BACKBONE FOR LOCAL BUSINESS<span>.</span></h2>
+                     <h4>OUR FOUNDER PUTS IT SIMPLY — WE'RE BUILDING THE OPERATING SYSTEM FOR LOCAL SERVICE BUSINESSES IN INDIA.</h4>
+                     <p>From the neighbourhood store to the fast-growing local enterprise, KARA Technologies builds the websites, apps and digital systems that let small businesses run smarter, get discovered online, and compete anywhere — while we proudly serve clients across the globe too.</p>
+                  </div>
+                  <div class="part2">
+                     <ul>
+                        <li><i class="fal fa-check"></i> Websites & apps built for how local business actually works.</li>
+                        <li><i class="fal fa-check"></i> Tools that help customers find and trust you online.</li>
+                        <li><i class="fal fa-check"></i> Real, ongoing support — not just a one-time build.</li>
+                     </ul>
+                     <div class="since">
+                        <span>SINCE <br>2024</span>
+                     </div>
+                  </div>
+                  <a href="service.html" class="btn layer-btn">DISCOVER MORE</a>
+               </div>
+            </div>
+         </div>
       </div>
+   </section>
 
-      <div class="col-xl-6">
-        <div class="section-heading w-75 mx-0 my-0">
-          <p class="mb-3">Contact Information</p>
-          <h3>Our Presence</h3>
-        </div>
 
-        <div class="row w-100 px-0 mt-5">
 
-          <!-- INDIA OFFICE -->
-          <div class="col-xl-6 mb-4">
-            <div class="address-container d-flex flex-column justify-content-between">
-              <div class="flag">
-                <img src="./assets/imgs/IN.png" alt="India Flag" class="img-fluid">
-              </div>
-              <div class="address-title">
-                <p class="text-secondary">India Office</p>
-              </div>
-              <div class="address-desc text-primary">
-                <p>Office Launching Shortly</p>
-              </div>
+   <!-- ======================================== SERVICE SECTION ======================================== -->
+   <section id="serviceSection">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6 mb-5 mb-lg-0">
+               <div class="sec-header">
+                  <h2>TECHNOLOGY SERVICES BUILT FOR SMALL BUSINESS<span>.</span></h2>
+                  <p>Whether you run a single shop in your town or a growing service business, KARA gives you enterprise-grade technology — website, app, marketing and design — built simple and priced fair.</p>
+               </div>
             </div>
-          </div>
-
-          <!-- UAE OFFICE (COMMENTED FOR NOW)
-          <div class="col-xl-6 mb-4">
-            <div class="address-container d-flex flex-column justify-content-between">
-              <div class="flag">
-                <img src="./assets/imgs/UAE.png" alt class="img-fluid">
-              </div>
-              <div class="address-title">
-                <p class="text-secondary">Development Office</p>
-              </div>
-              <div class="address-desc text-primary">
-                <p>Address coming soon</p>
-              </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>01</h3>
+                     <h4>UI/UX <br>DESIGNING</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/uiux.png" alt="" class="img01">
+                     <img src="img/icon/uiux02.png" alt="" class="img02">
+                  </div>
+               </div>
             </div>
-          </div>
-          -->
-
-          <!-- CANADA OFFICE (COMMENTED FOR NOW)
-          <div class="col-xl-6 mb-4">
-            <div class="address-container d-flex flex-column justify-content-between">
-              <div class="flag">
-                <img src="./assets/imgs/CA.png" alt class="img-fluid">
-              </div>
-              <div class="address-title">
-                <p class="text-secondary">Development Office</p>
-              </div>
-              <div class="address-desc text-primary">
-                <p>Address coming soon</p>
-              </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>02</h3>
+                     <h4>APP <br>DEVELOPMENT</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/app-development.png" alt="" class="img01">
+                     <img src="img/icon/app-development02.png" alt="" class="img02">
+                  </div>
+               </div>
             </div>
-          </div>
-          -->
-
-        </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>03</h3>
+                     <h4>SEO & CONTENT <br>WRITING</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/content-writing.png" alt="" class="img01">
+                     <img src="img/icon/content-writing02.png" alt="" class="img02">
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>04</h3>
+                     <h4>DIGITAL <br>MARKETING</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/digital-marketing.png" alt="" class="img01">
+                     <img src="img/icon/digital-marketing02.png" alt="" class="img02">
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>05</h3>
+                     <h4>GRAPHIC <br>DESIGNING</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/graphic-design.png" alt="" class="img01">
+                     <img src="img/icon/graphic-design02.png" alt="" class="img02">
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="service-box wow slideInRight" data-wow-duration="1.5s">
+                  <div class="txt-area">
+                     <h3>06</h3>
+                     <h4>WEBSITE <br>DEVELOPMENT</h4>
+                  </div>
+                  <div class="img-box">
+                     <img src="img/icon/web-development.png" alt="" class="img01">
+                     <img src="img/icon/web-development02.png" alt="" class="img02">
+                  </div>
+               </div>
+            </div>
+         </div>
       </div>
-
-    </div>
-  </div>
-</section>
+   </section>
 
 
 
-    <!-- Footer section -->
-    <div class="container">
-      <footer
-        class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
-        <div class="col mb-3">
-          <a href="/"
-            class="d-flex align-items-center mb-3 link-dark text-decoration-none">
-            <svg class="bi me-2" width="40" height="32"><use
-                xlink:href="#bootstrap"></use></svg>
-          </a>
-          <p class="text-muted">© 2022</p>
-        </div>
 
-        <div class="col mb-3">
-
-        </div>
-
-        <div class="col mb-3">
-          <h5>Section</h5>
-          <ul class="nav flex-column">
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Home</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Features</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Pricing</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">FAQs</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">About</a></li>
-          </ul>
-        </div>
-
-        <div class="col mb-3">
-          <h5>Section</h5>
-          <ul class="nav flex-column">
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Home</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Features</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Pricing</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">FAQs</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">About</a></li>
-          </ul>
-        </div>
-
-        <div class="col mb-3">
-          <h5>Section</h5>
-          <ul class="nav flex-column">
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Home</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Features</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">Pricing</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">FAQs</a></li>
-            <li class="nav-item mb-2"><a href="#"
-                class="nav-link p-0 text-muted">About</a></li>
-          </ul>
-        </div>
-      </footer>
-    </div>
-
-    <!-- <section id="our-services" class="py-5">
-      <div class="our-services-content container py-5">
-        <div class="section-heading text-center">
-          <p class="mb-3">🚧 Section Coming Soon 🚧</p>
-          <h3>This section is under development. Stay tuned for updates!</h3>
-        </div>
-        <div class="our-services-according row w-100 py-4 my-5">
-
-        </div>
+   <!-- ======================================== INDUSTRIES SECTION ======================================== -->
+   <section id="industriesSection">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-6">
+               <div class="sec-header">
+                  <h2>INDUSTRIES WE'RE BUILT FOR<span>.</span></h2>
+                  <p class="industries-sub">One operating system, tuned for the way each kind of local business actually runs.</p>
+               </div>
+            </div>
+            <div class="col-lg-6">
+               <div class="indicator float-lg-right">
+                  <span class="mixer active" data-filter="all">ALL</span>
+                  <span class="mixer" data-filter=".retail">RETAIL</span>
+                  <span class="mixer" data-filter=".food">FOOD &amp; HOSPITALITY</span>
+                  <span class="mixer" data-filter=".health">HEALTH &amp; WELLNESS</span>
+                  <span class="mixer" data-filter=".home">HOME SERVICES</span>
+               </div>
+            </div>
+         </div>
+         <div id="portfolio">
+            <div class="row">
+               <div class="col-md-6 col-lg-4 mix retail">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-store"></i></div>
+                     <span class="tile-tag">RETAIL</span>
+                     <h4>General &amp; Kirana Stores</h4>
+                     <p>Online catalogs, WhatsApp ordering and Google Business visibility for the neighbourhood store.</p>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4 mix retail">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-tshirt"></i></div>
+                     <span class="tile-tag">RETAIL</span>
+                     <h4>Fashion &amp; Lifestyle Boutiques</h4>
+                     <p>A digital storefront and social presence that helps boutiques sell beyond their own street.</p>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4 mix food">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-utensils"></i></div>
+                     <span class="tile-tag">FOOD &amp; HOSPITALITY</span>
+                     <h4>Restaurants &amp; Cafes</h4>
+                     <p>Direct online ordering, table bookings and local SEO — without handing margin to third-party apps.</p>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4 mix food">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-bread-slice"></i></div>
+                     <span class="tile-tag">FOOD &amp; HOSPITALITY</span>
+                     <h4>Cloud Kitchens &amp; Bakeries</h4>
+                     <p>Menus, ordering flows and marketing built for businesses that live and die by repeat orders.</p>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4 mix health">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-heartbeat"></i></div>
+                     <span class="tile-tag">HEALTH &amp; WELLNESS</span>
+                     <h4>Clinics, Salons &amp; Wellness Studios</h4>
+                     <p>Appointment booking, patient trust and a professional presence that gets found locally.</p>
+                  </div>
+               </div>
+               <div class="col-md-6 col-lg-4 mix home">
+                  <div class="industry-tile">
+                     <div class="icon-badge"><i class="fal fa-tools"></i></div>
+                     <span class="tile-tag">HOME SERVICES</span>
+                     <h4>Home &amp; Auto Services</h4>
+                     <p>Booking and service-request systems that cut missed calls for electricians, garages and repair pros.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
       </div>
-    </section> -->
+   </section>
 
-    <!-- Marquee Section -->
 
-    <!-- <div class="marquee-container">
-      <div class="gradient"></div>
-      <div class="marquee">
-          <span>Welcome to the infinite marquee!</span>
-          <span>Seamless scrolling effect.</span>
-          <span>Perfect for your black background!</span>
+   <!-- ======================================== FOUNDER SECTION ======================================== -->
+   <section id="founderSection">
+      <div class="founder-rings">
+         <span class="ring ring1"></span>
+         <span class="ring ring2"></span>
+         <span class="ring ring3"></span>
+         <span class="dot-grid"></span>
       </div>
-    </div> -->
+      <div class="container-fluid">
+         <div class="row align-items-stretch no-gutters">
+            <div class="col-lg-6 founder-text-col">
+               <div class="founder-text-wrap wow fadeInLeft" data-wow-duration="1.2s">
+                  <div class="sec-header">
+                     <h2>FROM THE FOUNDER<span>.</span></h2>
+                  </div>
+                  <div class="avatar-badge">RJ</div>
+                  <span class="quote-mark">&ldquo;</span>
+                  <blockquote class="pull-quote">
+                     We're building the operating system for local service businesses in India — one platform that helps them get discovered, get organised, and grow, wherever they are.
+                  </blockquote>
+                  <div class="founder-meta">
+                     <h4>Ridhabh Jain</h4>
+                     <p>Founder &amp; CEO, KARA Technologies</p>
+                  </div>
+               </div>
+               <div class="founder-stats">
+                  <div class="stat-box">
+                     <h3>1000+</h3>
+                     <p>Local Businesses We're<br>Aiming To Empower</p>
+                  </div>
+                  <div class="stat-box">
+                     <h3>India-First</h3>
+                     <p>Built For How Business<br>Actually Works Here</p>
+                  </div>
+                  <div class="stat-box">
+                     <h3>One Platform</h3>
+                     <p>Websites, Apps &amp; Growth<br>Tools, Together</p>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-6 founder-photo-col">
+               <div class="founder-photo wow fadeInRight" data-wow-duration="1.2s">
+                  <img src="img/founder-photo.png" alt="Ridhabh Jain — Founder &amp; CEO, KARA Technologies">
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
 
-    <!-- jQuery (required by Owl Carousel) -->
-    <script src="https://code.jquery.com/jquery-3.7.1.js"
-      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
-      crossorigin="anonymous"></script>
 
-    <!-- Bootstrap Bundle (if you need Bootstrap's JavaScript functionality) -->
-    <script src="./script/bootstrap.bundle.min.js"></script>
 
-    <!-- Owl Carousel -->
-    <script src="./script/owl.carousel.js"></script>
+   <section id="specialFeature">
+      <div class="container">
+         <div class="row">
+            <div class="col">
+               <div class="sec-header">
+                  <h2>WHY LOCAL BUSINESSES CHOOSE KARA<span>.</span></h2>
+               </div>
+            </div>
+         </div>
+         <div class="row">
+            <div class="col">
+               <div class="owl-carousel">
+                  <div class="service-box">
+                     <div class="img-box">
+                        <img src="img/service01.jpg" alt="">
+                     </div>
+                     <div class="txt-box">
+                        <h4>LOCAL BUSINESS, LOCAL UNDERSTANDING</h4>
+                        <p>We know how Indian small businesses actually operate, and we build technology that fits that reality — not the other way around.</p>
+                        <a href="service.html" class="btn font-btn"><i class="fal fa-chevron-right" aria-hidden="true"></i></a>
+                     </div>
+                  </div>
+                  <div class="service-box">
+                     <div class="img-box">
+                        <img src="img/service02.jpg" alt="">
+                     </div>
+                     <div class="txt-box">
+                        <h4>BUILT TO SCALE GLOBALLY</h4>
+                        <p>Start local, grow global. The same systems that power a shop in your town are ready to serve clients anywhere in the world.</p>
+                        <a href="service.html" class="btn font-btn"><i class="fal fa-chevron-right" aria-hidden="true"></i></a>
+                     </div>
+                  </div>
+                  <div class="service-box">
+                     <div class="img-box">
+                        <img src="img/service03.jpg" alt="">
+                     </div>
+                     <div class="txt-box">
+                        <h4>ONE PARTNER, EVERY DIGITAL NEED</h4>
+                        <p>Website, app, marketing, design — one team handles it all, so you're not juggling five different vendors.</p>
+                        <a href="service.html" class="btn font-btn"><i class="fal fa-chevron-right" aria-hidden="true"></i></a>
+                     </div>
+                  </div>
+                  <div class="service-box">
+                     <div class="img-box">
+                        <img src="img/service02.jpg" alt="">
+                     </div>
+                     <div class="txt-box">
+                        <h4>REAL SUPPORT, REAL PEOPLE</h4>
+                        <p>No ticket queues into the void. Our team stays with you well after launch to help your business keep growing.</p>
+                        <a href="service.html" class="btn font-btn"><i class="fal fa-chevron-right" aria-hidden="true"></i></a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
 
-    <!-- Swiper (if you need Swiper for other sections) -->
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-    <!-- Owl Carousel Initialization -->
-    <script src="./script/owlcarousel.js"></script>
 
-    <!-- Swiper Initialization -->
-    <script src="./script/swiper.js"></script>
 
-    <!-- Custom Main Scripts -->
-    <script src="./script/main.js"></script>
 
-    <!-- Dust Animation -->
-    <script src="./script/dustAnimation.js"></script>
 
-  </body>
+
+
+   <!-- ======================================== WORK SECTION ======================================== -->
+   <section id="workSection" class="text-center">
+      <div class="overlay">
+         <div class="container">
+            <div class="row">
+               <div class="col-lg-3 col-md-6">
+                  <div class="work-box">
+                     <div class="txt-box">
+                        <h2><span class="counter">150</span></h2>
+                        <p>Satisfied Clients</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6">
+                  <div class="work-box box-2">
+                     <div class="txt-box">
+                        <h2><span class="counter">200</span></h2>
+                        <p>Projects Completed</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6 mt-4 pt-1 mt-md-0 pt-md-0">
+                  <div class="work-box box-3">
+                     <div class="txt-box">
+                        <h2><span class="counter">25</span></h2>
+                        <p>Towns & Cities Reached</p>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6">
+                  <div class="work-box box-4">
+                     <div class="txt-box">
+                        <h2><span class="counter">5</span></h2>
+                        <p>Years Combined Team Experience</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+
+
+   <!-- ======================================== TESTIMONIAL SECTION ======================================== -->
+   <section id="testimonialSection">
+      <div class="container">
+         <div class="row">
+            <div class="col">
+               <div class="sec-header">
+                  <h2>WHAT LOCAL BUSINESSES SAY<span>.</span></h2>
+               </div>
+            </div>
+         </div>
+         <div class="row">
+            <div class="col">
+               <div class="owl-carousel">
+                  <div class="testimonial-box">
+                     <div class="top-part">
+                        <div class="client-icon">
+                           <i class="fal fa-user"></i>
+                        </div>
+                        <div class="txt">
+                           <p>PURU GOYAL</p>
+                           <span>EX STAFF ENGINEER, TESLA</span>
+                           <a href="https://www.linkedin.com/in/puru-goyal-7b4ba081/" target="_blank" rel="noopener" class="linkedin-link"><i class="fab fa-linkedin"></i> View LinkedIn</a>
+                        </div>
+                        <div class="quote">
+                           <img src="img/icon/quote.png" class="img01" alt="">
+                           <img src="img/icon/quote02.png" class="img02" alt="">
+                        </div>
+                     </div>
+          <p class="feedback">KARA Technologies is a perfect fit for what they're building — their ideas and their thinking really stand out. I'm genuinely inspired by the agenda their founder is running. Their vision for driving meaningful digital transformation is truly impressive.</p>
+                  </div>
+                  <div class="testimonial-box">
+                     <div class="top-part">
+                        <div class="client-icon">
+                           <i class="fal fa-user"></i>
+                        </div>
+                        <div class="txt">
+                           <p>MURLI DHAR (M D) AGRAWAL</p>
+                           <span>PROFESSOR , ßDIGITAL TRANSFORMATION, AI STRATEGY</span>
+                           <a href="https://www.linkedin.com/in/murli-dhar-agrawal-7a792510/" target="_blank" rel="noopener" class="linkedin-link"><i class="fab fa-linkedin"></i> View LinkedIn</a>
+                        </div>
+                        <div class="quote">
+                           <img src="img/icon/quote.png" class="img01" alt="">
+                           <img src="img/icon/quote02.png" class="img02" alt="">
+                        </div>
+                     </div>
+                     <p class="feedback">What KARA Technologies is doing for local businesses reflects exactly the kind of digital transformation thinking I coach leaders on. Their approach to bringing Industry 4.0-style thinking down to the local business level is genuinely commendable.</p>
+                  </div>
+                  <div class="testimonial-box">
+                     <div class="top-part">
+                        <div class="client-icon">
+                           <i class="fal fa-user"></i>
+                        </div>
+                        <div class="txt">
+                           <p>RISHIT GUPTA</p>
+                           <span>BUSINESS DEVELOPMENT MANAGER, DLC GROUP</span>
+                           <a href="https://www.linkedin.com/in/rishit-gupta-6417462bb/" target="_blank" rel="noopener" class="linkedin-link"><i class="fab fa-linkedin"></i> View LinkedIn</a>
+                        </div>
+                        <div class="quote">
+                           <img src="img/icon/quote.png" class="img01" alt="">
+                           <img src="img/icon/quote02.png" class="img02" alt="">
+                        </div>
+                     </div>
+                   <p class="feedback">From a business development standpoint, what stands out about KARA is the clarity of vision — the founder isn't just building software, he's building an operating system for how local business gets done in India.feels practical and deeply focused on creating real impact for businesses.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+
+   <!-- ======================================== CONTACT AREA 2 ======================================== -->
+   <section id="contactArea">
+      <div class="container">
+         <div class="contact-box wow fadeInRightBi" data-wow-duration="1.5s">
+            <div class="row">
+               <div class="col-lg-9 mb-3 mb-lg-0">
+                  <div class="sec-header">
+                     <h2>LET'S BRING YOUR BUSINESS <br>ONLINE<span>.</span></h2>
+                  </div>
+               </div>
+               <div class="col-lg-3">
+                  <a href="contact.html" class="btn layer-btn">CONTACT WITH US</a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+
+
+
+   <!-- ======================================== FOOTER SECTION ======================================== -->
+   <section id="footerSection">
+      <div class="container">
+         <div class="row">
+            <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
+               <div class="footer-box">
+                  <a href="index.html" class="logo"><img src="img/logo2.png" alt="KARA Technologies" style="height:38px; filter: brightness(0) invert(1);"></a>
+                  <p class="about">KARA Technologies is building the operating system for local service businesses in India — helping small businesses go digital and grow, while proudly serving clients around the world.</p>
+                  <div class="social-links">
+                     <a href="#"><i class="fab fa-facebook"></i></a>
+                     <a href="#"><i class="fab fa-twitter"></i></a>
+                     <a href="#"><i class="fab fa-instagram"></i></a>
+                     <a href="#" class="mr-0"><i class="fab fa-linkedin"></i></a>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5 mb-lg-0">
+               <div class="footer-box box2">
+                  <p class="title">EXPLORE</p>
+                  <ul>
+                     <li><a href="service.html">Services</a></li>
+                     <li><a href="index.html#industriesSection">Industries We Serve</a></li>
+                     <li><a href="index.html#founderSection">Our Founder</a></li>
+                     <li><a href="index.html#testimonialSection">Testimonials</a></li>
+                     <li class="mb-0"><a href="contact.html">Contact Us</a></li>
+                  </ul>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
+               <div class="footer-box box3">
+                  <p class="title">CONTACT</p>
+                  <div class="icon-box">
+                     <div class="icon">
+                        <i class="fal fa-map-marker-alt"></i>
+                     </div>
+                     <div class="txt">
+                        <span>Connaught Place, New Delhi 110001</span>
+                     </div>
+                  </div>
+                  <div class="icon-box">
+                     <div class="icon">
+                        <i class="fal fa-envelope"></i>
+                     </div>
+                     <div class="txt">
+                        <span>adminrish@karatechonologies.info</span>
+                     </div>
+                  </div>
+                  <div class="icon-box mb-0">
+                     <div class="icon">
+                        <i class="fal fa-phone-alt"></i>
+                     </div>
+                     <div class="txt">
+                        <span>+91 98765 43210</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+               <div class="footer-box box4">
+                  <p class="title">NEWSLETTER</p>
+                  <form>
+                     <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                     </div>
+                     <button type="submit" class="btn" name="button"><i class="fal fa-envelope"></i></button>
+                  </form>
+                  <span>Sign up for updates on how we're powering local business across India.</span>
+               </div>
+            </div>
+         </div>
+         <div class="copy-right">
+            <div class="row">
+               <div class="col">
+                  <span>Copyright © 2026 KARA Technologies. All rights reserved.</span>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+
+   <!-- ======================================== SCROLL TO TOP ICON ======================================== -->
+   <a href="#" class="scroll-up">
+      <i class="fal fa-chevron-up"></i>
+   </a>
+
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.min.js"></script>
+   <script src="js/popper.min.js"></script>
+   <script src="js/font-awesome-pro.js"></script>
+   <!-- SCROLL ANIAMATION Plugin -->
+   <script src="js/wow.min.js"></script>
+   <!-- MIXIT UP Plugin -->
+   <script src="js/mixitup.min.js"></script>
+   <!-- MAGNIFIC POPUP Plugin -->
+   <script src="js/jquery.magnific-popup.min.js"></script>
+   <!-- CounterUp Plugin -->
+   <script src="js/jquery.counterup.min.js"></script>
+   <script src="js/jquery.waypoints.min.js"></script>
+   <!-- OWL CAROUSEL Plugin -->
+   <script src="js/owl.carousel.min.js"></script>
+   <script src="js/custom.js"></script>
+   <script>
+   </script>
+</body>
 </html>
